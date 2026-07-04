@@ -1,0 +1,22 @@
+{
+  "name": "natours",
+  "version": "1.0.0",
+  "description": "learning Express and MongoDb",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "start:prod": "NODE_ENV=production nodemon server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "mongodb": "^7.3.0",
+    "mongoose": "^9.7.2",
+    "morgan": "^1.11.0",
+    "slugify": "^1.6.9",
+    "validator": "^13.15.35"
+  },
+  "type": "module"
+}
